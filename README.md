@@ -12,7 +12,7 @@ React + Vite frontend with a FastAPI backend for a local Zerodha Kite Connect lo
 ## Run the backend
 
 ```powershell
-cd "C:\Users\Neha\OneDrive\Desktop\Algo-trading project\backend"
+cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -24,7 +24,7 @@ uvicorn main:app --reload --port 8000
 In a second PowerShell window:
 
 ```powershell
-cd "C:\Users\Neha\OneDrive\Desktop\Algo-trading project\frontend"
+cd frontend
 npm install
 npm run dev
 ```
