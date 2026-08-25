@@ -1,0 +1,13 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.kite_session.json
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets
+credentials.env
+.env
+.env.*

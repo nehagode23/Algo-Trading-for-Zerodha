@@ -1,0 +1,5 @@
+.scanner-form { grid-template-columns: repeat(5, minmax(100px, 1fr)) auto; }
+.scanner-form select { display:block; width:100%; background:#0c1425; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:.7rem; margin-top:.4rem; }
+.scanner-form select:focus { outline:none; border-color:var(--accent); }
+@media (max-width: 1050px) { .scanner-form { grid-template-columns: repeat(3, 1fr); } .scanner-form button { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .scanner-form { grid-template-columns: 1fr; } }
